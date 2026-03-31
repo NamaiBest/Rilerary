@@ -1,0 +1,2 @@
+# No external dependencies required
+# Python >= 3.8 has all necessary built-in modules
